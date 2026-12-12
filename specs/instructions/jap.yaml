@@ -4,7 +4,7 @@ instruction:
   opcode: "0130000"  # Octal format (page 92)
   mask: "1111_1111_0000_0000"  # 8 bits displacement,
   description: |
-    Condition: Jump if (A) > 0 (jump if A positive)
+    Branch when A >= 0 (bit 15 clear)
   detailed_description: |
     If condition true, jump to the address of the program counter plus the value of displacement.
     If condition false, continue program execution at (P) + 1.    

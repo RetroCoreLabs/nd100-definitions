@@ -1,7 +1,7 @@
 instruction:
   name: "RDIV"
   description: |
-    Divide double accumulator with source; quotient in A, remainder in D
+    Register divide: the 32-bit number in A and D over sr; A gets the quotient, D the remainder
     A: = AD/(sr)
     (AD = A * (sr) + D)
 

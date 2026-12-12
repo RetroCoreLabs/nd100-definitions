@@ -665,13 +665,13 @@ metadata:
               description: "Arithmetic shift. During right shift, bit 15 is extended. During left shift, zeros are shifted in from right."
             - name: "ROT"
               value: "01"
-              description: "Rotational shift. Most and least significant bits are connected."
+              description: "Rotate: bit 15 and bit 0 are joined, so bits shifted out at one end come in at the other."
             - name: "ZIN"
               value: "10"
               description: "Zero end input"
             - name: "LIN"
               value: "11"
-              description: "Link end input. The last vacated bit is fed to M after every shift instruction."
+              description: "Link end input: the M flag fills the freed bit; as with every shift, the last bit shifted out goes to M."
         - name: "register"
           type: "enum"
           bits: "7-8"
@@ -685,7 +685,7 @@ metadata:
         - name: SHR
           type: "assembler_flag" # This is a feature of the assembler.  # todo:implement in assembler an VS code integrations
           bits: 0
-          description:  This a feature of the assembler. This mnemonic can be used to specify shift right, so that instead of calculating the 2's complement for the number of right shifts required, SHR can be used. 
+          description:  An assembler word only. SHR n shifts right n places, so the programmer need not write the negative (2's complement) count. 
 
             # The instruction which shifts the A register contents three places to the right can be written as:
             # SHA 75

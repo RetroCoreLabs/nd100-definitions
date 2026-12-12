@@ -1,7 +1,7 @@
 instruction:
   name: IOX
   description: |
-    Exchange information between I/O system and A register.
+    Moves one word between A and an I/O device register (input or output by bit 0 of the address).
     
    
   opcode: "0164000"  # Octal

@@ -1,7 +1,7 @@
 instruction:
   name: LASB
   description: |
-    Load the A register with the contents of the segment-table bank (STBNK).
+    A gets a word of the segment table bank (STBNK).
     
     (A) <--- (ea)
     

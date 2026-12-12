@@ -1,7 +1,7 @@
 instruction:
   name: LBYTP
   description: |
-    Load the A register with a byte from physical memory.
+    A gets one byte of a byte array in physical memory.
     
     (D) points to the bank number containing the byte array
     (T) points to the start of a byte array

@@ -1,7 +1,7 @@
 instruction:
   name: LBITP
   description: |
-    Load single bit accumulator (K) with physical memory bit.
+    K gets one bit of a bit array in physical memory.
     
     (T) points to the bank number containing the bit array
     (X) points to the start of a bit array

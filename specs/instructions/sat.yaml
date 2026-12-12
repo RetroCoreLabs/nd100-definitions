@@ -1,6 +1,6 @@
 instruction:
   name: "SAT"
-  description: "Set argument to T"
+  description: "T gets the signed 8-bit number in the instruction"
 
   detailed_description: |
     Set argument to T.

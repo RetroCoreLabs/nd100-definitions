@@ -1,7 +1,7 @@
 instruction:
   name: "SUB"
   description: |
-    Subtract from A register
+    A gets A minus the memory word at the effective address
     A ⟵ A - (EL)
 
     Subtract the contents of the memory location pointed to by the effective address from the A register, leaving the result in A.

@@ -1,7 +1,7 @@
 instruction:
   name: "EXR"
   description: |
-    Execute instruction found in specified register
+    Runs the word held in the source register as the next instruction
 
     The contents of the sr register are executed as the next instruction.
     If sr contains a memory reference instruction, the address is given as part of the instruction.    

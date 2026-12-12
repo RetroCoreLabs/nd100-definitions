@@ -1,7 +1,7 @@
 instruction:
   name: MIX3
   description: |
-    Multiply index by 3.
+    X gets (A - 1) times 3.
     
     (X) ⟵ [(A)-1] * 3
     

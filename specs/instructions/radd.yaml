@@ -1,7 +1,7 @@
 instruction:
   name: "RADD"
   description: |
-    Add source to destination (dr): = (dr) + (sr)
+    Register add: dr gets dr plus sr
     
   detailed_description: |
     These instructions specify operations between source (sr) and destination (dr) registers.

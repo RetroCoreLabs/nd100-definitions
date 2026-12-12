@@ -1,7 +1,7 @@
 instruction:
   name: PIOF
   description: |
-    Memory management and interrupt system OFF
+    Turns off both paging and interrupts (IOF and POF in one)
     
     Disables both the memory management and interrupt systems. This combines the functions of the IOF and POF instructions.
 

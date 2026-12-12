@@ -1,6 +1,6 @@
 instruction:
   name: "AAX"
-  description: "Add argument to X"
+  description: "X gets X plus the signed 8-bit number in the instruction"
 
   detailed_description: |
     Add argument to the X register.

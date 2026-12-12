@@ -1,7 +1,7 @@
 instruction:
   name: LXSB
   description: |
-    Load the X register from the segment table bank (STBNK).
+    X gets a word of the segment table bank (STBNK).
     
     (X) <--- (ea)
     

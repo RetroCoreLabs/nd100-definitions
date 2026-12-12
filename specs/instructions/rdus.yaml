@@ -1,7 +1,7 @@
 instruction:
   name: RDUS
   description: |
-    Read a word without using cache
+    A gets a word from memory, never from the cache
     
     (T) points to the virtual memory word to be accessed
     (A) ⟵ memory word addressed by T

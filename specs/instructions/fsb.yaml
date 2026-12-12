@@ -1,7 +1,7 @@
 instruction:
   name: "FSB"
   description: |
-    Subtract from floating point accumulator.
+    Float subtract: the two-word number at the effective address is taken from the float accumulator.
     
     The contents of two sequential memory locations, pointed to by the effective address, are subtracted from the contents of the floating point accumulator (A and D registers). 
     The result is held in the accumulator.

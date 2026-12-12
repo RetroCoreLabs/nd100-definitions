@@ -1,7 +1,7 @@
 instruction:
   name: LWCS
   description: |
-    Writable Control Store Instruction
+    Writes the writable microprogram store (a no-op on the ND-110)
     
     This instruction is PRIVILEGED and only available to:
       - programs running in system mode (rings 2-3)

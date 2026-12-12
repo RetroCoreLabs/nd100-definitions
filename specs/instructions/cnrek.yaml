@@ -1,7 +1,7 @@
 instruction:
   name: CNREK
   description: |
-    Clear non-reentrant pages (SINTRAN K only).
+    Empties the page table entries of the pages that are not reentrant; for SINTRAN K.
 
     A SINTRAN III instruction of the ND-110 microprogram, used by SINTRAN K only. For every bit that is set in a bitmap of words addressed by T and X, it clears the matching page table entry. CLNREENT is the same operation for other SINTRAN versions.
 

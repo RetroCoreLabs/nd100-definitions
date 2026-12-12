@@ -1,7 +1,7 @@
 instruction:
   name: SACB
   description: |
-    Store the A register in the core map table bank (CMBNK).
+    A is written to a word of the core map table bank (CMBNK).
     
     (ea) <--- (A)
     

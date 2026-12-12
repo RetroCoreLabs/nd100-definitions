@@ -1,7 +1,7 @@
 instruction:
   name: LBIT
   description: |
-    Load single bit accumulator (K) with logical memory bit.
+    K gets one bit of a bit array in logical memory.
     
     (X) points to the start of a bit array
     (A) points to the bit within the array

@@ -1,7 +1,7 @@
 instruction:
   name: "FDV"
   description: |
-    Divide floating point accumulator
+    Float divide: the float accumulator over the two-word number at the effective address
 
     The contents of the floating point accumulator (A and D registers) are divided by the contents of two sequential memory locations, pointed to by the effective address.   
   detailed_description: |

@@ -1,7 +1,7 @@
 instruction:
   name: IOXT
   description: |
-    Exchange information between I/O system and A register.
+    Moves one word between A and an I/O device register whose address is in T.
    
   opcode: "150415"  # Octal
   mask: "1111_1111_1111_1111" # top 16 bits are opcode

@@ -1,7 +1,7 @@
 instruction:
   name: REPT
   description: |
-    Enter reentrant segment in page tables. (See Appendix B for a software description.)
+    Puts a reentrant segment into the page tables (software side: Appendix B of the manual).
 
   detailed_description: |
     This instruction is privileged. It is only available to programs running in system mode (rings 2-3) and to programs running without memory protection.

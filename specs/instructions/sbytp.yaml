@@ -1,7 +1,7 @@
 instruction:
   name: SBYTP
   description: |
-    Store a byte in physical memory.
+    Stores a byte into a byte array in physical memory.
     
     (D) points to the bank number containing the byte array
     (T) points to the start of a byte array

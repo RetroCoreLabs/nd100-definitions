@@ -4,7 +4,7 @@ instruction:
   opcode: "0143600"  # Octal format (
   mask: "1111_1111_1100_0000" # top 16 bits are opcode
   description: |
-    Transfer IDENT code of interrupting device with highest priority on the specified level to A register. 
+    A gets the IDENT code of the top-priority device asking for an interrupt on the given level.
 
   detailed_description: |
     Identify vectored interrupt. Finds and serves the input/output device that caused an interrupt on the given program level. A hardware search is made on that level; the first interrupting device found answers with its identification code and turns off its interrupt.

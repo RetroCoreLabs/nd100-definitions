@@ -1,7 +1,7 @@
 instruction:
   name: BSTC
   description: |
-    Store complement and set
+    Bit gets NOT K, then K becomes 1
 
     bit ⟵ NOT K, K ⟵ 1
 

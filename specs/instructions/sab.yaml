@@ -1,6 +1,6 @@
 instruction:
   name: "SAB"
-  description: "Set argument to B"
+  description: "B gets the signed 8-bit number in the instruction"
 
   detailed_description: |
     Set argument to B.

@@ -1,7 +1,7 @@
 instruction:
   name: CLNREENT
   description: |
-    Clear non reentrant pages.
+    Empties the page table entries of the pages that are not reentrant.
     
     The contents of the memory address at A + 2 are read to find the page table to be cleared along with the SINTRAN RT bitmap (addressed by the X and T registers). 
     The page table entries corresponding to those bits set in the RT bitmap are then cleared.

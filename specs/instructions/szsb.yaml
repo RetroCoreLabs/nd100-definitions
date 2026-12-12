@@ -1,7 +1,7 @@
 instruction:
   name: SZSB
   description: |
-    Store zero in the segment-table bank (STBNK).
+    A word of the segment table bank (STBNK) is set to 0.
     
     (ea) <--- 0
     

@@ -1,7 +1,7 @@
 instruction:
   name: "FMU"
   description: |
-    Multiply floating point accumulator.
+    Float multiply: the float accumulator times the two-word number at the effective address.
 
     The contents of the floating point accumulator (A and D registers) are multiplied by the contents of two sequential memory locations, pointed to by the effective address. 
     The result is held in the accumulator.

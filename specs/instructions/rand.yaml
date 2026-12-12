@@ -1,7 +1,7 @@
 instruction:
   name: "RAND"
   description: |
-    Logical AND to destination 
+    Register AND: dr gets dr AND sr
     (dr): = (dr) & (sr)
 
   detailed_description: |

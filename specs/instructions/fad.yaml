@@ -1,7 +1,7 @@
 instruction:
   name: "FAD"
   description: |        
-    Add to floating point accumulator
+    Float add: the two-word number at the effective address is added to the float accumulator
 
     (A) ⟵ (ea)     + (T)
     (D) ⟵ (ea + 1) + (A)

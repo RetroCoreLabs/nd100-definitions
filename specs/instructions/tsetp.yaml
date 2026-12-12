@@ -1,7 +1,7 @@
 instruction:
   name: TSETP
   description: |
-    Test and set physical memory word.
+    A gets a physical memory word while that word is set to all ones, in one step (for locks between CPUs).
     
   detailed_description: |
     (T) points to the physical memory bank to be accessed

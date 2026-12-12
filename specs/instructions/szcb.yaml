@@ -1,7 +1,7 @@
 instruction:
   name: SZCB
   description: |
-    Store zero in the core map-table bank (CMBNK).
+    A word of the core map table bank (CMBNK) is set to 0.
     
     (ea) <--- 0
     

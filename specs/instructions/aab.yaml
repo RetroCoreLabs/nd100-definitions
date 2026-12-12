@@ -1,6 +1,6 @@
 instruction:
   name: "AAB"
-  description: "Add argument to B"
+  description: "B gets B plus the signed 8-bit number in the instruction"
 
   detailed_description: |
     Add argument to the B register.

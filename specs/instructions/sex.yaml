@@ -1,7 +1,7 @@
 instruction:
   name: SEX
   description: |
-    Set extended address mode
+    Turns on the extended (24-bit) address mode
     
     
   detailed_description: |

@@ -1,7 +1,7 @@
 instruction:
   name: REX
   description: |
-    Reset extended address mode
+    Turns off the extended (24-bit) address mode
 
   detailed_description: |
     This instruction is privileged. It is only available to programs running in system mode (rings 2-3) and to programs running without memory protection.

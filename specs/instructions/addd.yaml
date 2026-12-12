@@ -1,7 +1,7 @@
 instruction:
   name: ADDD
   description: |
-    Add two decimal operands.
+    Decimal add: operand 2 is added into operand 1.
     
     (op1) ⟵ (op1) + (op2)
     

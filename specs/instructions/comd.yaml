@@ -1,7 +1,7 @@
 instruction:
   name: COMD
   description: |
-    Compare two decimal operands.
+    Decimal compare of operand 1 with operand 2; the answer (-1, 0 or 1) goes to A.
     
     (A) ⟵ (op1) compared to (op2)
     

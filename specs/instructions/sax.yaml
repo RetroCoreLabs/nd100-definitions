@@ -1,6 +1,6 @@
 instruction:
   name: "SAX"
-  description: "Set argument to X"
+  description: "X gets the signed 8-bit number in the instruction"
 
   detailed_description: |
     Set argument to X.

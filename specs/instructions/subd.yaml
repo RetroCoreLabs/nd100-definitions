@@ -1,7 +1,7 @@
 instruction:
   name: SUBD
   description: |
-    Subtract two decimal operands.
+    Decimal subtract: operand 2 is taken from operand 1.
     
     (op1) ⟵ (op1) - (op2)
     

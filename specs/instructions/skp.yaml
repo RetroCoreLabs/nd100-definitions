@@ -1,7 +1,7 @@
 instruction:
   name: SKP
   description: |
-    The next instruction is skipped if a specified condition is true.
+    Compare two registers (dr - sr); when the test holds, the next word is jumped over.
 
   detailed_description: |
     SKP can be qualified by eight different mnemonics which use the flags set by the following expression:

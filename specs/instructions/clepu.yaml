@@ -1,7 +1,7 @@
 instruction:
   name: CLEPU
   description: |
-    Clear page tables and collect PGU information.
+    Empties page table entries and gathers their PGU (page used) bits.
 
   detailed_description: |  
     This instruction collects information on the PGU (page used) bit of a page table entry whilst executing CLEPT.

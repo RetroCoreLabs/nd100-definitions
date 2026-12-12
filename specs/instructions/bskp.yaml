@@ -1,7 +1,7 @@
 instruction:
   name: BSKP
   description: |
-    Skip next location if specified condition is true
+    Test one bit of a register; when the test holds, the next word is jumped over
 
     P ⟵ P+1
 

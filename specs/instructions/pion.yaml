@@ -1,7 +1,7 @@
 instruction:
   name: PION
   description: |
-    Memory management and interrupt system ON
+    Turns on both paging and interrupts (ION and PON in one)
     
     Enable both the memory management and interrupt systems. This combines the functions of the ION and PON instructions.
 

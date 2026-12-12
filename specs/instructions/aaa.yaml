@@ -1,6 +1,6 @@
 instruction:
   name: "AAA"
-  description: "Add argument to A"
+  description: "A gets A plus the signed 8-bit number in the instruction"
 
   detailed_description: |
     Add argument to the A register.

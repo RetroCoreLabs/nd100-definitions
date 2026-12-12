@@ -1,7 +1,7 @@
 instruction:
   name: LACB
   description: |
-    Load the A register from the core map-table bank (CMBNK).
+    A gets a word of the core map table bank (CMBNK).
     
     (A) <--- (ea)
     

@@ -1,7 +1,7 @@
 instruction:
   name: SASB
   description: |
-    Store the A register contents in the segment table bank (STBNK).
+    A is written to a word of the segment table bank (STBNK).
     
     (ea) <--- (A)
     

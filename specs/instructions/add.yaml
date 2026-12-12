@@ -1,7 +1,7 @@
 instruction:
   name: "ADD"
   description: |
-    Add to A register
+    A gets A plus the memory word at the effective address
     
     A ⟵ A + (EL)
     Add the contents of the memory location pointed to by the effective address to the A register, leaving the result in A.

@@ -1,7 +1,7 @@
 instruction:
   name: TRA
   description: |
-    Transfer to A register
+    A gets a copy of the named internal register
     The internal register given in the instruction is copied into the A register.  
 
   detailed_description: |

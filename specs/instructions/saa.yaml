@@ -1,6 +1,6 @@
 instruction:
   name: "SAA"
-  description: "Set argument to A"
+  description: "A gets the signed 8-bit number in the instruction"
 
   detailed_description: |
     Set argument to A.

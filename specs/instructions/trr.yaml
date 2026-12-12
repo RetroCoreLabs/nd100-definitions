@@ -1,7 +1,7 @@
 instruction:
   name: TRR
   description: |
-    Transfer A to internal register
+    The named internal register gets a copy of A
     The internal register given in the instruction is loaded with the contents of the A register.
     
   detailed_description: |

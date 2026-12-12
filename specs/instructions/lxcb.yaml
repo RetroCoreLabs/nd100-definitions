@@ -1,7 +1,7 @@
 instruction:
   name: LXCB
   description: |
-    Load the X register from the core table bank (CMBNK).
+    X gets a word of the core map table bank (CMBNK).
     
     (X) <--- (ea)
     

@@ -3,7 +3,7 @@ instruction:
   format: "JPL <address mode> <displacement>"
   opcode: "134000"  # Octal <<
   description: |
-    Jump to subroutine (jump link)
+    Call: L gets the return address, then jump to the effective address
     
     The contents of the program counter are transferred to the L register and the next instruction is taken from the effective address of the JPL instruction.
     Note that the L register points to the instruction after the jump(the program counter incremented before transfer to the L register).	

@@ -1,7 +1,7 @@
 instruction:
   name: REMPL
   description: |
-    Remove page from page list.
+    Takes a page off a page list.
 
     A SINTRAN III instruction of the ND-110 microprogram. It takes the core map table entry addressed by X out of the page list it is on: the entries before and after it are linked to each other, and words 0 and 1 of the removed entry are cleared. INSPL does the opposite.
 

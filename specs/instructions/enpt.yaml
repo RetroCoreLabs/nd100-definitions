@@ -1,7 +1,7 @@
 instruction:
   name: ENPT
   description: |
-    Enter segment in page tables.
+    Puts a segment into the page tables.
 
     A SINTRAN III instruction of the ND-110 microprogram. It walks the chain of core map table entries that starts at the entry in X, writing a page table entry for each page of the segment, and follows the link in word 0 of each entry until X is 0. If an interrupt becomes pending during the walk, P is set back by one and the instruction stops, so it runs again from where it stopped once the interrupt is served. REPT does the same for a reentrant segment.
 

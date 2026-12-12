@@ -1,7 +1,7 @@
 instruction:
   name: INSPL
   description: |
-    Insert page in page list. (See Appendix B for a software description.)
+    Adds a page to a page list (software side: Appendix B of the manual).
 
   detailed_description: |
     Insert page in page list. A SINTRAN III control instruction; the manual refers to its Appendix B for a software description and gives no further detail in the instruction section.

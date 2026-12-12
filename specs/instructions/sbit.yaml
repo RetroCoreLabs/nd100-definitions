@@ -1,7 +1,7 @@
 instruction:
   name: SBIT
   description: |
-    Store the single bit accumulator (K) in a logical memory bit.
+    K is written to one bit of a bit array in logical memory.
     
     (X) points to the start of a bit array
     (A) points to the bit within the array

@@ -1,7 +1,7 @@
 instruction:
   name: "RMPY"
   description: |
-    Multiply source with destination; result in double accumulator
+    Register multiply: sr times dr, the 32-bit product in A and D
     AD ⟵ (sr) * (dr)
 
   detailed_description: |

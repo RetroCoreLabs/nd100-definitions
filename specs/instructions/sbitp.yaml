@@ -1,7 +1,7 @@
 instruction:
   name: SBITP
   description: |
-    Store the single bit accumulator (K) in a physical memory bit.
+    K is written to one bit of a bit array in physical memory.
     
     (T) points to the bank number containing the bit array
     (X) points to the start of a bit array

@@ -1,8 +1,7 @@
 instruction:
   name: "MON"
   description: |
-    The MON instruction is used in special different contexts when running under an operating system.
-    It provides system call functionality through different monitor call numbers.
+    Monitor call: the number in the low 8 bits picks the operating system service.
 
   detailed_description: |
     The unsigned <monitor_call_number> allows 256 monitor calls.

@@ -1,6 +1,6 @@
 instruction:
   name: "AAT"
-  description: "Add argument to T"
+  description: "T gets T plus the signed 8-bit number in the instruction"
 
   detailed_description: |
     Add argument to the T register.
